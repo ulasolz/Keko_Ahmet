@@ -4,7 +4,7 @@ Proje kaynakları `src/KekoAhmetInsaat/` klasöründeki ASP.NET Core MVC uygulam
 
 GitHub Pages'te çalışabilmesi için `site/` altında aynı sayfaların statik sürümü bulunur. `main` dalına gönderilen değişiklikler GitHub Actions ile otomatik yayımlanır.
 
-Yayın adresi: https://ulasolz.github.io/Keko_Ahmet/
+Beklenen yayın adresi (GitHub Pages etkinleştirildiğinde): https://ulasolz.github.io/Keko_Ahmet/
 
 ## Yerelde çalıştırma
 
