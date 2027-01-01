@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380">
+  <rect width="640" height="380" fill="#f1ede5"/>
+  <ellipse cx="321" cy="316" rx="154" ry="19" fill="#ddd5c8"/>
+  <path d="M205 131h230l-22 165H227z" fill="#fff" stroke="#8f8a81" stroke-width="6"/>
+  <ellipse cx="320" cy="131" rx="115" ry="24" fill="#e8e4dc" stroke="#8f8a81" stroke-width="6"/>
+  <path d="M220 183h200v66H220z" fill="#d6a748"/>
+  <text x="320" y="224" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#fff">İÇ CEPHE</text>
+  <path d="M235 123c0-93 170-93 170 0" fill="none" stroke="#8f8a81" stroke-width="7"/>
+  <path d="M434 85h56v112h-56z" rx="8" fill="#a96e36"/>
+  <path d="M490 85h18v72h-18z" fill="#d6a748"/>
+  <path d="M508 85h47" stroke="#8f8a81" stroke-width="6"/>
+</svg>
